@@ -36,7 +36,9 @@ a { color: inherit; }
 .btn--main { background: var(--green); color: #fff; }
 .btn--line { margin-top: 28px; max-width: 320px; }
 
-.hero { padding: 56px 0 64px; background: radial-gradient(circle at 85% 20%, #EFE4D3 0, rgba(239, 228, 211, 0) 55%), var(--base); }
+.hero { padding: 56px 0 64px; background: var(--base); position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%; background: #EFE4D3; right: -180px; top: -140px; opacity: .7; }
+.hero .container { position: relative; }
 .hero__place { font-size: 13px; color: var(--wood); font-weight: 700; }
 .hero__title { font-family: var(--serif); font-size: clamp(30px, 8.6vw, 52px); line-height: 1.5; margin-top: 12px; }
 .hero__lead { margin-top: 20px; color: var(--sub); font-size: 15px; }
